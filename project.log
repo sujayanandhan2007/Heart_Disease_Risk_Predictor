@@ -1,0 +1,32 @@
+2026-05-23 08:04:56,801 - INFO - Missing values found in 2 columns
+2026-05-23 08:04:56,813 - INFO - Handling missing values...
+2026-05-23 08:04:56,822 - INFO - Filled ca with mode: 0.0
+2026-05-23 08:04:56,826 - INFO - Filled thal with mode: 3.0
+2026-05-23 08:04:56,829 - INFO - Missing values handled: 6 -> 6
+2026-05-23 08:04:56,835 - INFO - No duplicate rows found
+2026-05-23 08:04:56,894 - INFO - Capping outliers...
+2026-05-23 08:04:56,937 - INFO - Outliers capped successfully
+2026-05-23 08:04:56,937 - INFO - Correcting data types...
+2026-05-23 08:06:08,136 - INFO - Missing values found in 2 columns
+2026-05-23 08:06:08,148 - INFO - Handling missing values...
+2026-05-23 08:06:08,155 - INFO - Filled ca with mode: 0.0
+2026-05-23 08:06:08,159 - INFO - Filled thal with mode: 3.0
+2026-05-23 08:06:08,161 - INFO - Missing values handled: 6 -> 6
+2026-05-23 08:06:08,167 - INFO - No duplicate rows found
+2026-05-23 08:06:08,222 - INFO - Capping outliers...
+2026-05-23 08:06:08,262 - INFO - Outliers capped successfully
+2026-05-23 08:06:08,263 - INFO - Correcting data types...
+2026-05-23 08:06:08,276 - INFO - Data types corrected
+2026-05-23 08:06:08,303 - INFO - Created age_group feature
+2026-05-23 08:06:08,305 - INFO - Created bp_category feature
+2026-05-23 08:06:08,307 - INFO - Created chol_category feature
+2026-05-23 08:06:08,309 - INFO - Created hr_zone feature
+2026-05-23 08:06:08,312 - INFO - Created stress_risk_index feature
+2026-05-23 08:06:08,316 - INFO - Created vessel_risk feature
+2026-05-23 08:06:08,322 - INFO - Created interaction features
+2026-05-23 08:06:08,325 - INFO - Encoded age_group -> age_group_encoded
+2026-05-23 08:06:08,327 - INFO - Encoded bp_category -> bp_category_encoded
+2026-05-23 08:06:08,329 - INFO - Encoded chol_category -> chol_category_encoded
+2026-05-23 08:06:08,331 - INFO - Encoded hr_zone -> hr_zone_encoded
+2026-05-23 08:06:08,333 - INFO - Encoded vessel_risk -> vessel_risk_encoded
+2026-05-23 08:06:08,336 - INFO - Prepared 22 features for modeling

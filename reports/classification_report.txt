@@ -1,0 +1,18 @@
+HEART DISEASE PREDICTION - CLASSIFICATION REPORT
+==================================================
+
+              precision    recall  f1-score   support
+
+  No Disease       0.90      0.85      0.88        33
+     Disease       0.83      0.89      0.86        28
+
+    accuracy                           0.87        61
+   macro avg       0.87      0.87      0.87        61
+weighted avg       0.87      0.87      0.87        61
+
+
+Additional Metrics:
+Sensitivity (Recall for Disease): 0.8929
+Specificity: 0.8485
+Positive Predictive Value (Precision): 0.8333
+Negative Predictive Value: 0.9032
